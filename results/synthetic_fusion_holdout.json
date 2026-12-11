@@ -1,0 +1,29 @@
+{
+  "evidence": "SYNTHETIC_FUSION_HOLDOUT",
+  "run_id": 48734228246,
+  "development_scenes": 10,
+  "test_scenes": 30,
+  "alpha": 100,
+  "mean_test_rmse": {
+    "arithmetic": 0.05656503762924999,
+    "inverse_variance": 0.04907168539076022,
+    "psf_aware": 0.040597608588546205
+  },
+  "paired_comparisons": {
+    "arithmetic": {
+      "mean_paired_rmse_difference": -0.01596742904070378,
+      "bootstrap95": [
+        -0.016105233132823648,
+        -0.015825385205945907
+      ]
+    },
+    "inverse_variance": {
+      "mean_paired_rmse_difference": -0.008474076802213999,
+      "bootstrap95": [
+        -0.008646550636882046,
+        -0.00827206765700499
+      ]
+    }
+  },
+  "warning": "Synthetic simulator only; no physical sensor validation."
+}
