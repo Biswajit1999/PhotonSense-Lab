@@ -1,0 +1,30 @@
+{
+  "evidence": "REAL_LIDAR_SPATIAL_HOLDOUT",
+  "run_id": 48733786468,
+  "source": "https://s3.amazonaws.com/hobu-lidar/autzen-classified.copc.laz",
+  "points_sha256": "9ddbb2b9ce81de8881258957422117f3c8631c9952f05ec12e1bc0762bb55446",
+  "n_ground": 5060,
+  "coverage": 1,
+  "buffer_m": 1,
+  "models": {
+    "plane": {
+      "bias_m": -0.034976404155474324,
+      "rmse_m": 0.4177547314297104,
+      "mae_m": 0.33813876432497103,
+      "p95_abs_m": 0.8049313195155605
+    },
+    "robust_plane": {
+      "bias_m": -0.05316475353709064,
+      "rmse_m": 0.42965309668430474,
+      "mae_m": 0.3469139980495429,
+      "p95_abs_m": 0.83803595994127
+    },
+    "quadratic": {
+      "bias_m": 0.014868742416789245,
+      "rmse_m": 0.35758338724879346,
+      "mae_m": 0.27523661267904415,
+      "p95_abs_m": 0.7019152296829476
+    }
+  },
+  "warning": "One acquisition and previously inspected patch; no absolute accuracy or generalized superiority claim."
+}

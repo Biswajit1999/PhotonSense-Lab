@@ -31,3 +31,14 @@ Verify data rights and citations; include independent acquisition/ground control
 
 ## References and availability
 laspy COPC interface: https://laspy.readthedocs.io/en/latest/api/laspy.copc.html ; public sample documentation: https://github.com/PDAL/data ; USGS 3DEP: https://www.usgs.gov/3d-elevation-program ; Raspberry Pi camera software: https://www.raspberrypi.com/documentation/computers/camera_software.html . Add peer-reviewed literature and relevant dataset-specific citation after verification. Code and protocols are versioned in this repository.
+
+## 6. Executed spatial validation and comparative result
+The real-data workflow completed successfully and passed all 14 offline tests ([run 48733786468](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48733786468)). All 5,060 ground points were predicted once in spatially withheld blocks. The one-metre gap was excluded from each fold's training set.
+
+| Model | Bias (m) | RMSE (m) | MAE (m) | P95 absolute (m) |
+|---|---:|---:|---:|---:|
+| Ordinary plane | -0.03498 | 0.41775 | 0.33814 | 0.80493 |
+| Huber plane | -0.05316 | 0.42965 | 0.34691 | 0.83804 |
+| Quadratic | +0.01487 | 0.35758 | 0.27524 | 0.70192 |
+
+Quadratic interpolation reduced pooled held-out RMSE by 14.40% relative to the ordinary plane. This is an observed exploratory result on one patch, not a general claim or an independent measurement of sensor accuracy. A robust plane did not improve these metrics. Future tests must use separate preselected acquisitions, survey control and spatially appropriate uncertainty intervals. Machine-readable verified metrics: results/autzen_spatial_holdout.json.
