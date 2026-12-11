@@ -1,6 +1,6 @@
 # Laboratory architecture
 
-![Measurement pipeline](figures/workflow.svg)
+![Measurement pipeline](figures/workflow.png)
 
 The camera path is a passive optical imaging instrument. The LiDAR path initially uses analytic simulations and public point clouds. A camera alone does not measure active time of flight.
 

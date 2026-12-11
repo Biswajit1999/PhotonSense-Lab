@@ -1,12 +1,12 @@
 # PhotonSense Lab
 
-![PhotonSense Lab — optical engineering, remote sensing and LiDAR](docs/figures/cover.svg)
+![PhotonSense Lab — optical engineering, remote sensing and LiDAR](docs/figures/cover.png)
 
 **Research lead: Biswajit Jana** · Optical engineering · Scientific instrumentation · Remote sensing · AI-assisted development and drafting.
 
 PhotonSense is a research and learning laboratory connecting geometrical and Fourier optics, detector characterization, passive imaging, active ranging theory, satellite reflectance, terrain analysis and inverse problems. It combines mathematical derivations with practical Python experiments and public observations. The Raspberry Pi camera experiments require actual hardware; a passive camera is not a LiDAR instrument.
 
-[![Scientific verification](https://github.com/Biswajit1999/PhotonSense-Lab/actions/workflows/tests.yml/badge.svg)](https://github.com/Biswajit1999/PhotonSense-Lab/actions/workflows/tests.yml)
+[Scientific verification status](https://github.com/Biswajit1999/PhotonSense-Lab/actions/workflows/tests.yml)
 
 ## Verified results (2026-12-11)
 | Experiment | Result | Interpretation |
@@ -32,7 +32,7 @@ $$NDVI=\frac{\rho_{NIR}-\rho_R}{\rho_{NIR}+\rho_R}.$$
 For full derivations, assumptions, examples and laboratory design see [mathematical foundations](docs/MATHEMATICAL_FOUNDATIONS.md) and the [A–Z manual](docs/MANUAL.md).
 
 ## Measurement architecture
-![Workflow](docs/figures/workflow.svg)
+![Workflow](docs/figures/workflow.png)
 
 | Module | Measurement or analysis |
 |---|---|
