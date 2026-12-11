@@ -1,0 +1,361 @@
+{
+  "evidence": "REAL_LEAVE_ONE_PATCH_OUT_GEOMETRY_SELECTOR",
+  "bundle_sha256": "dc119dd8b24794c4459544572b0002dbeb98e485a39b82b55ff6f552d09480c7",
+  "features": [
+    "log1p nearest distance",
+    "log1p 64th distance",
+    "angular imbalance",
+    "log1p local plane residual RMS",
+    "outside convex hull"
+  ],
+  "ridge": 0.1,
+  "patches": [
+    {
+      "heldout_patch": 0,
+      "training_patches": [
+        1,
+        2
+      ],
+      "training_global_model": "tin_fallback",
+      "buffers": [
+        {
+          "buffer_m": 0,
+          "n": 5205,
+          "rmse_m": {
+            "plane": 0.28343240581238593,
+            "quadratic": 0.31541102251422154,
+            "idw64": 0.22373690320305878,
+            "local_plane128": 0.11454881236979303,
+            "tin_fallback": 0.1546680201736935,
+            "geometry_selector": 0.15077532313090058,
+            "training_global": 0.1546680201736935,
+            "equal_mean": 0.17332921744610902
+          },
+          "choices": {
+            "plane": 0,
+            "quadratic": 159,
+            "idw64": 1035,
+            "local_plane128": 3646,
+            "tin_fallback": 365
+          }
+        },
+        {
+          "buffer_m": 1,
+          "n": 5205,
+          "rmse_m": {
+            "plane": 0.28889481742370254,
+            "quadratic": 0.3339354029136988,
+            "idw64": 0.23123292812746013,
+            "local_plane128": 0.1326302013153682,
+            "tin_fallback": 0.14526036248502638,
+            "geometry_selector": 0.13456506216429284,
+            "training_global": 0.14526036248502638,
+            "equal_mean": 0.19195068798539988
+          },
+          "choices": {
+            "plane": 0,
+            "quadratic": 155,
+            "idw64": 297,
+            "local_plane128": 4407,
+            "tin_fallback": 346
+          }
+        },
+        {
+          "buffer_m": 2,
+          "n": 5205,
+          "rmse_m": {
+            "plane": 0.29614872828104716,
+            "quadratic": 0.3593146998471952,
+            "idw64": 0.24879812732892337,
+            "local_plane128": 0.17747128206274237,
+            "tin_fallback": 0.15838905888958657,
+            "geometry_selector": 0.14394690148631892,
+            "training_global": 0.15838905888958657,
+            "equal_mean": 0.20916049978636042
+          },
+          "choices": {
+            "plane": 0,
+            "quadratic": 159,
+            "idw64": 63,
+            "local_plane128": 4623,
+            "tin_fallback": 360
+          }
+        },
+        {
+          "buffer_m": 4,
+          "n": 5205,
+          "rmse_m": {
+            "plane": 0.31414341621422903,
+            "quadratic": 0.41306719279377146,
+            "idw64": 0.27079111081634843,
+            "local_plane128": 0.2760601497255816,
+            "tin_fallback": 0.21508950471379354,
+            "geometry_selector": 0.22095855780520077,
+            "training_global": 0.21508950471379354,
+            "equal_mean": 0.25391141141049517
+          },
+          "choices": {
+            "plane": 0,
+            "quadratic": 135,
+            "idw64": 2,
+            "local_plane128": 4574,
+            "tin_fallback": 494
+          }
+        }
+      ]
+    },
+    {
+      "heldout_patch": 1,
+      "training_patches": [
+        0,
+        2
+      ],
+      "training_global_model": "local_plane128",
+      "buffers": [
+        {
+          "buffer_m": 0,
+          "n": 5997,
+          "rmse_m": {
+            "plane": 0.971852189498394,
+            "quadratic": 0.6778829153210043,
+            "idw64": 0.5156117999957252,
+            "local_plane128": 0.3934595128117082,
+            "tin_fallback": 0.3633599913185012,
+            "geometry_selector": 0.3545575046508854,
+            "training_global": 0.3934595128117082,
+            "equal_mean": 0.45531709347005483
+          },
+          "choices": {
+            "plane": 80,
+            "quadratic": 275,
+            "idw64": 3282,
+            "local_plane128": 1206,
+            "tin_fallback": 1154
+          }
+        },
+        {
+          "buffer_m": 1,
+          "n": 5997,
+          "rmse_m": {
+            "plane": 1.0154541082782613,
+            "quadratic": 0.7382316209253742,
+            "idw64": 0.6096839855178603,
+            "local_plane128": 0.47591432943097145,
+            "tin_fallback": 0.40841181009238975,
+            "geometry_selector": 0.41809443358238363,
+            "training_global": 0.47591432943097145,
+            "equal_mean": 0.4996898310460074
+          },
+          "choices": {
+            "plane": 95,
+            "quadratic": 0,
+            "idw64": 3259,
+            "local_plane128": 1415,
+            "tin_fallback": 1228
+          }
+        },
+        {
+          "buffer_m": 2,
+          "n": 5997,
+          "rmse_m": {
+            "plane": 1.0592655784608136,
+            "quadratic": 0.8017115461883878,
+            "idw64": 0.6816956313884658,
+            "local_plane128": 0.5939967811192782,
+            "tin_fallback": 0.5970390301998504,
+            "geometry_selector": 0.5654297036747549,
+            "training_global": 0.5939967811192782,
+            "equal_mean": 0.5852644676504579
+          },
+          "choices": {
+            "plane": 149,
+            "quadratic": 0,
+            "idw64": 3042,
+            "local_plane128": 1567,
+            "tin_fallback": 1239
+          }
+        },
+        {
+          "buffer_m": 4,
+          "n": 5997,
+          "rmse_m": {
+            "plane": 1.1608077555768719,
+            "quadratic": 0.9357991450108473,
+            "idw64": 0.8271061547548841,
+            "local_plane128": 0.7874611972370492,
+            "tin_fallback": 0.7737840130093367,
+            "geometry_selector": 0.7123643569709317,
+            "training_global": 0.7874611972370492,
+            "equal_mean": 0.6915855311104802
+          },
+          "choices": {
+            "plane": 367,
+            "quadratic": 0,
+            "idw64": 2260,
+            "local_plane128": 1755,
+            "tin_fallback": 1615
+          }
+        }
+      ]
+    },
+    {
+      "heldout_patch": 2,
+      "training_patches": [
+        0,
+        1
+      ],
+      "training_global_model": "tin_fallback",
+      "buffers": [
+        {
+          "buffer_m": 0,
+          "n": 4173,
+          "rmse_m": {
+            "plane": 0.12639507139292086,
+            "quadratic": 0.10337588099185892,
+            "idw64": 0.0953317668841088,
+            "local_plane128": 0.07077978458192352,
+            "tin_fallback": 0.1056707751677401,
+            "geometry_selector": 0.10421461510832974,
+            "training_global": 0.1056707751677401,
+            "equal_mean": 0.06717533225172051
+          },
+          "choices": {
+            "plane": 0,
+            "quadratic": 0,
+            "idw64": 1216,
+            "local_plane128": 1412,
+            "tin_fallback": 1545
+          }
+        },
+        {
+          "buffer_m": 1,
+          "n": 4173,
+          "rmse_m": {
+            "plane": 0.13244976107658693,
+            "quadratic": 0.1050392251261681,
+            "idw64": 0.109678701434711,
+            "local_plane128": 0.0953220982047293,
+            "tin_fallback": 0.11282681344967387,
+            "geometry_selector": 0.10687214202709362,
+            "training_global": 0.11282681344967387,
+            "equal_mean": 0.07320751106511694
+          },
+          "choices": {
+            "plane": 0,
+            "quadratic": 0,
+            "idw64": 390,
+            "local_plane128": 1765,
+            "tin_fallback": 2018
+          }
+        },
+        {
+          "buffer_m": 2,
+          "n": 4173,
+          "rmse_m": {
+            "plane": 0.13811883510415665,
+            "quadratic": 0.10648338479839888,
+            "idw64": 0.1193588698900257,
+            "local_plane128": 0.1094337683894039,
+            "tin_fallback": 0.1549544654648597,
+            "geometry_selector": 0.14736033986329333,
+            "training_global": 0.1549544654648597,
+            "equal_mean": 0.08521951730887904
+          },
+          "choices": {
+            "plane": 0,
+            "quadratic": 0,
+            "idw64": 123,
+            "local_plane128": 1786,
+            "tin_fallback": 2264
+          }
+        },
+        {
+          "buffer_m": 4,
+          "n": 4173,
+          "rmse_m": {
+            "plane": 0.15332793736062897,
+            "quadratic": 0.11142811071997925,
+            "idw64": 0.14378258632301677,
+            "local_plane128": 0.17985319758345467,
+            "tin_fallback": 0.3143477588870642,
+            "geometry_selector": 0.30954630559838453,
+            "training_global": 0.3143477588870642,
+            "equal_mean": 0.11511521084587739
+          },
+          "choices": {
+            "plane": 0,
+            "quadratic": 0,
+            "idw64": 0,
+            "local_plane128": 968,
+            "tin_fallback": 3205
+          }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "buffer_m": 0,
+      "n_test": 15375,
+      "equal_patch_rmse_m": {
+        "plane": 0.4605598889012336,
+        "quadratic": 0.365556606275695,
+        "idw64": 0.27822682336096427,
+        "local_plane128": 0.19292936992114162,
+        "tin_fallback": 0.2078995955533116,
+        "geometry_selector": 0.2031824809633719,
+        "training_global": 0.21793276938438058,
+        "equal_mean": 0.2319405477226281
+      }
+    },
+    {
+      "buffer_m": 1,
+      "n_test": 15375,
+      "equal_patch_rmse_m": {
+        "plane": 0.47893289559285024,
+        "quadratic": 0.39240208298841367,
+        "idw64": 0.31686520502667714,
+        "local_plane128": 0.2346222096503563,
+        "tin_fallback": 0.22216632867569663,
+        "geometry_selector": 0.21984387925792337,
+        "training_global": 0.24466716845522388,
+        "equal_mean": 0.25494934336550806
+      }
+    },
+    {
+      "buffer_m": 2,
+      "n_test": 15375,
+      "equal_patch_rmse_m": {
+        "plane": 0.49784438061533914,
+        "quadratic": 0.422503210277994,
+        "idw64": 0.3499508762024716,
+        "local_plane128": 0.2936339438571415,
+        "tin_fallback": 0.3034608515180989,
+        "geometry_selector": 0.28557898167478907,
+        "training_global": 0.30244676849124147,
+        "equal_mean": 0.29321482824856576
+      }
+    },
+    {
+      "buffer_m": 4,
+      "n_test": 15375,
+      "equal_patch_rmse_m": {
+        "plane": 0.5427597030505765,
+        "quadratic": 0.48676481617486594,
+        "idw64": 0.4138932839647498,
+        "local_plane128": 0.41445818151536185,
+        "tin_fallback": 0.4344070922033982,
+        "geometry_selector": 0.41428974012483905,
+        "training_global": 0.4389661536126357,
+        "equal_mean": 0.3535373844556176
+      }
+    }
+  ],
+  "warning": "Previously inspected patches of one acquisition. Target XY and training elevations are used, never target elevation for selection. Training errors computed from disjoint spatial folds in other patches. No independent acquisition validation or reliable generalization uncertainty. Repeated buffers are not independent observations. Fixed comparators include the full PS-04 set.",
+  "execution": {
+    "run_id": 48855924305,
+    "job_id": 150233547491,
+    "source_commit": "7f06abe2867da319e9ecbfdb72f35c75d0adc9bd",
+    "url": "https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48855924305"
+  }
+}

@@ -125,3 +125,9 @@ stronger fixed local-plane baseline overturns the original adaptive advantage. S
 Equal-patch RMSE winners at 0, 1, 2, 4 m: local plane-128 (0.192929 m), TIN + fallback (0.222166 m), local plane-128 (0.293634 m), IDW-64 (0.413893 m). The 4 m difference from local plane-128 is just 0.000565 m, not evidence of meaningful superiority. All 15,375 measured returns are included; one acquisition only. Mean TIN fallback fraction increases from 26.87% to 39.62%.
 
 [Protocol](docs/RESEARCH_PS04.md) · [Executed result](results/ps04_summary.json) · [Workflow](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48851993045)
+
+## PS05 observational experiment
+
+The geometry selector beats the retrospective best individual fixed comparator at 1 and 2 m by 1.05% and 2.74%, but loses at 0 and 4 m. The equal-weight ensemble is strongest at 4 m (0.353537 m against 0.413893 m best fixed; 14.58% lower). The 61,500 target-buffer combinations reuse 15,375 unique returns from three patches of one acquisition. No independent acquisition validation. Prioritize frozen ensemble replication, not a universal superiority claim.
+
+[Protocol](docs/RESEARCH_PS05.md) · [Full result](results/ps05_result.json) · [Execution](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48855924305)
