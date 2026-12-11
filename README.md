@@ -107,3 +107,7 @@ The laboratory is designed for reproducibility, not claims of novel algorithms w
 [PS-01 research question](docs/RESEARCH_QUESTION_PS01.md): nested buffered model selection with IDW baseline. Five previously examined real Autzen patches, 23,089 ground points, mean patch RMSE 0.37312 m vs best fixed comparator 0.41504 m. This is exploratory same-acquisition evidence.
 
 No originality or external-validation claim; independent confirmatory experiments are required.
+
+## Research database and website
+
+[SQLite database construction guide](database/README.md) · [Project website source](docs/index.html) · [About / Pages configuration](docs/ABOUT.md). The database is constructed from checksum-verified original workflow artifacts. The website requires GitHub Pages to be enabled in settings.
