@@ -1,0 +1,33 @@
+# PhotonSense: traceable optical measurements and spatial validation of public LiDAR data
+
+**Biswajit Jana — research lead; draft for human review.** AI-assisted development and drafting. Not submitted, not peer reviewed.
+
+## Abstract
+A reproducible instrumentation laboratory requires explicit sensor models, calibration, unit conventions and independent test data. PhotonSense implements optical simulations, camera calibration, paired-frame photon-transfer estimation, multispectral indices and public point-cloud analysis. A bounded public Autzen LiDAR query yielded 5,197 points, of which 5,060 were classified as ground. A descriptive full-patch ground-plane fit gave vertical residual RMS 1.0476027459 US survey feet (0.3193 m), with a median absolute residual of 0.7381078945 US survey feet (0.2250 m). Eleven offline verification tests passed for the public-data revision. These are within-dataset descriptive measurements, not absolute sensor accuracy. Subsequent experiments test spatial holdout prediction and controlled optical fusion.
+
+## 1. Introduction
+Passive optical imaging and active time-of-flight systems solve different inverse problems but share measurement uncertainty, spatial sampling and calibration challenges. This framework links their numerical analysis without conflating a camera with LiDAR. The proposed scientific direction is reproducible comparison of uncertainty-aware optical fusion and terrain estimation; a literature review and independent data are needed before novelty is established.
+
+## 2. Methods
+The initial LiDAR experiment uses classified Autzen COPC data, source URL https://s3.amazonaws.com/hobu-lidar/autzen-classified.copc.laz , native bounds [637200,851150,637300,851250], requested resolution 2 native units. The compound CRS is NAD83 / Oregon GIC Lambert (international feet) + NAVD88 (US survey feet). Convert horizontal distances by 0.3048 and vertical distances by 1200/3937 metres per foot. The sample covers 30.48 m × 30.48 m nominally. Classification code 2 defines the ground subset; it is not independently validated. Fit a local vertical plane z=a+bx+cy on the selected ground points. Spatial validation compares OLS, Huber plane and quadratic surface under fixed blocked splits with a training buffer. Optical fusion is a separate synthetic benchmark with fixed development/test seeds.
+
+## 3. Verified preliminary results
+| Measurement | Result |
+|---|---:|
+| Retrieved points | 5,197 |
+| Classified ground points | 5,060 |
+| Ground fraction | 97.36% |
+| Full-patch vertical plane residual RMS | 0.3193 m |
+| Full-patch median absolute residual | 0.2250 m |
+| Initial public-data revision offline tests | 11/11 |
+
+Point-array SHA-256: 9ddbb2b9ce81de8881258957422117f3c8631c9952f05ec12e1bc0762bb55446. Execution evidence: https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48731591714 and https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48731591755 . Results of the blocked and fusion experiments must be inserted from reviewed run artifacts.
+
+## 4. Interpretation and limitations
+A fitted-plane residual describes terrain variability and sampling/model effects, not absolute LiDAR accuracy. No surveyed reference points or independent acquisition were used in this initial experiment. COPC sampling density differs from original flight density. The Raspberry Pi model and camera sensor are not yet identified; no physical camera noise or optical resolution has been measured. Synthetic fusion uses idealized PSFs and noise. Avoid extrapolation to operational remote sensing.
+
+## 5. Publication gate
+Verify data rights and citations; include independent acquisition/ground control and physically measured camera calibration; compare robust baselines with scene-level confidence intervals; publish exact software environment, split definitions, checksums and reviewed figures. Do not represent simulated data as physical measurements or this exploratory result as a new scientific discovery.
+
+## References and availability
+laspy COPC interface: https://laspy.readthedocs.io/en/latest/api/laspy.copc.html ; public sample documentation: https://github.com/PDAL/data ; USGS 3DEP: https://www.usgs.gov/3d-elevation-program ; Raspberry Pi camera software: https://www.raspberrypi.com/documentation/computers/camera_software.html . Add peer-reviewed literature and relevant dataset-specific citation after verification. Code and protocols are versioned in this repository.

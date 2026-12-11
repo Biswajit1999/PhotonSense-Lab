@@ -34,3 +34,7 @@ The paired-frame gain estimator accepts externally decoded linear arrays. It is 
 ## Independent measurement checks
 
 [Spatially held-out terrain validation](docs/TERRAIN_VALIDATION.md): metric-unit conversion and equal-test-set model comparisons.
+
+## Research manuscript and benchmark
+
+[Optical fusion capstone](docs/FUSION_CAPSTONE.md) and [preliminary manuscript draft](manuscript/DRAFT.md). Verified evidence only; not a submitted paper.
