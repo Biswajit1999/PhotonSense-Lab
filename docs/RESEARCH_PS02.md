@@ -1,0 +1,9 @@
+# PS-02: stronger interpolation baselines challenge the previous result
+
+Research lead: Biswajit Jana. AI-assisted development. This exploratory experiment reuses five previously studied Autzen patches from one acquisition. The nested selector previously improved on four baselines, but that comparison was incomplete. Add fixed IDW64, distance-weighted local planes with 32 or 128 neighbors, and linear triangulation with explicit local-plane fallback outside the convex hull. Local weighted planes solve a small weighted least-squares problem with a slope ridge of 1e-6 in normalized local coordinates. Preserve the original buffered 3×3 folds and compare two nested selectors (original four models; all eight models). The same outer targets are used; no outer targets enter inner fits or selection. The new fixed-model comparison is retrospective and not an external holdout.
+
+The fixed local plane128 has equal-patch mean RMSE 0.36107153 m, better than the original nested selector (0.37312371 m) and extended selector (0.37738192 m). The earlier reported 10.1% improvement was conditional on the weaker comparator set. Do not claim superiority. The expanded candidate set actually worsened the nested selector by 1.14%. This motivates understanding selection regret, geometry and extrapolation under buffered spatial gaps. Existing work on terrain-based interpolation and density effects includes https://doi.org/10.1080/19475683.2013.843590 and https://www.sciencedirect.com/science/article/pii/S0169555X22003415 .
+
+Next gate: use independently acquired LiDAR scenes; freeze strong comparator set; predeclare acquisition-level splits and coverage criteria; report error by gap width, density, terrain curvature and extrapolation geometry. No new method or absolute LiDAR accuracy claim.
+
+Reproduce: python terrain_strong_benchmark.py PhotonSense_Research.sqlite --out terrain_strong_results.json

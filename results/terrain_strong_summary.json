@@ -1,0 +1,98 @@
+{
+  "evidence": "EXPLORATORY_SAME_ACQUISITION_STRONGER_BASELINES",
+  "patches": [
+    {
+      "patch": "central",
+      "n_test": 5060,
+      "rmse": {
+        "plane": 0.4177547314297104,
+        "robust_plane": 0.42965309668430474,
+        "quadratic": 0.35758338724879346,
+        "idw16": 0.3006169110236659,
+        "idw64": 0.30384710958932093,
+        "local_plane32": 0.32302952673405844,
+        "local_plane128": 0.3393212684654169,
+        "tin_fallback": 0.30389522070523184,
+        "nested_original": 0.3485064146577134,
+        "nested_extended": 0.4054754031124573
+      }
+    },
+    {
+      "patch": "east",
+      "n_test": 6666,
+      "rmse": {
+        "plane": 0.07075954946395673,
+        "robust_plane": 0.0722400946029329,
+        "quadratic": 0.1067946952943412,
+        "idw16": 0.06574157964831008,
+        "idw64": 0.0644258613280812,
+        "local_plane32": 0.10153127362660018,
+        "local_plane128": 0.0772001446825211,
+        "tin_fallback": 0.08801098263015025,
+        "nested_original": 0.06761782516780357,
+        "nested_extended": 0.08320636223321849
+      }
+    },
+    {
+      "patch": "north",
+      "n_test": 4085,
+      "rmse": {
+        "plane": 0.8619044552686973,
+        "robust_plane": 0.8152331014261315,
+        "quadratic": 0.9814296603496899,
+        "idw16": 1.09337746386489,
+        "idw64": 1.1298709104956635,
+        "local_plane32": 1.0192045002253527,
+        "local_plane128": 0.7800803979340475,
+        "tin_fallback": 0.7966133762880296,
+        "nested_original": 0.8152331014261315,
+        "nested_extended": 0.8154688952306651
+      }
+    },
+    {
+      "patch": "south",
+      "n_test": 2219,
+      "rmse": {
+        "plane": 0.2845655660824135,
+        "robust_plane": 0.2798124397369518,
+        "quadratic": 0.3546073415634643,
+        "idw16": 0.33901261179397224,
+        "idw64": 0.35498404728900096,
+        "local_plane32": 0.8423635614396805,
+        "local_plane128": 0.3653204528838207,
+        "tin_fallback": 0.815324988918643,
+        "nested_original": 0.3095313201801221,
+        "nested_extended": 0.308854137860354
+      }
+    },
+    {
+      "patch": "west",
+      "n_test": 5059,
+      "rmse": {
+        "plane": 0.5030242719251008,
+        "robust_plane": 0.4918129465471279,
+        "quadratic": 0.2747699881544445,
+        "idw16": 0.3694815341724198,
+        "idw64": 0.37728348334702466,
+        "local_plane32": 0.30685894184025286,
+        "local_plane128": 0.243435388024004,
+        "tin_fallback": 0.28484310206424196,
+        "nested_original": 0.3247298986275839,
+        "nested_extended": 0.27390480220111785
+      }
+    }
+  ],
+  "mean_patch_rmse_m": {
+    "plane": 0.4276017148339758,
+    "robust_plane": 0.4177503357994897,
+    "quadratic": 0.41503701452214664,
+    "idw16": 0.4336460201006516,
+    "idw64": 0.4460822824098182,
+    "local_plane32": 0.518597560773189,
+    "local_plane128": 0.361071530397962,
+    "tin_fallback": 0.45773753412125934,
+    "nested_original": 0.3731237120118709,
+    "nested_extended": 0.37738192012756255
+  },
+  "warning": "Same previously inspected Autzen acquisition; TIN fallback local plane outside hull; no external survey validation."
+}

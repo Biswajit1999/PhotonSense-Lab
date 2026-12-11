@@ -111,3 +111,7 @@ No originality or external-validation claim; independent confirmatory experiment
 ## Research database and website
 
 [SQLite database construction guide](database/README.md) · [Project website source](docs/index.html) · [About / Pages configuration](docs/ABOUT.md). The database is constructed from checksum-verified original workflow artifacts. The website requires GitHub Pages to be enabled in settings.
+
+## PS-02 — stronger exploratory comparison
+
+stronger fixed local-plane baseline overturns the original adaptive advantage. See [PS-02 protocol](docs/RESEARCH_PS02.md). Same previously examined data; independent confirmation and originality assessment remain pending.

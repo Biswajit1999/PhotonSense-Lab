@@ -54,3 +54,7 @@ All four predeclared additional Autzen patches succeeded (run 48737380400; 21/21
 [PS-01 research question](../docs/RESEARCH_QUESTION_PS01.md): nested buffered model selection with IDW baseline. Five previously examined real Autzen patches, 23,089 ground points, mean patch RMSE 0.37312 m vs best fixed comparator 0.41504 m. This is exploratory same-acquisition evidence.
 
 No originality or external-validation claim; independent confirmatory experiments are required.
+
+## PS-02 — stronger exploratory comparison
+
+stronger fixed local-plane baseline overturns the original adaptive advantage. See [PS-02 protocol](../docs/RESEARCH_PS02.md). Same previously examined data; independent confirmation and originality assessment remain pending.
