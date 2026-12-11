@@ -1,40 +1,97 @@
 # PhotonSense Lab
-Research lead: Biswajit Jana (draft attribution). AI-assisted development. No hardware measurements or experimental claims yet.
-Python 3.10+. Create and activate a virtual environment, then:
-    pip install -r requirements.txt
+
+![PhotonSense Lab — optical engineering, remote sensing and LiDAR](docs/figures/cover.svg)
+
+**Research lead: Biswajit Jana** · Optical engineering · Scientific instrumentation · Remote sensing · AI-assisted development and drafting.
+
+PhotonSense is a research and learning laboratory connecting geometrical and Fourier optics, detector characterization, passive imaging, active ranging theory, satellite reflectance, terrain analysis and inverse problems. It combines mathematical derivations with practical Python experiments and public observations. The Raspberry Pi camera experiments require actual hardware; a passive camera is not a LiDAR instrument.
+
+[![Scientific verification](https://github.com/Biswajit1999/PhotonSense-Lab/actions/workflows/tests.yml/badge.svg)](https://github.com/Biswajit1999/PhotonSense-Lab/actions/workflows/tests.yml)
+
+## Verified results (2026-12-11)
+| Experiment | Result | Interpretation |
+|---|---|---|
+| Public Autzen COPC query | 5,197 points, 5,060 ground | Real public LiDAR |
+| Full-patch plane fit | 0.3193 m vertical RMS | Terrain residual, not absolute accuracy |
+| Spatial holdout | 0.41775 m plane vs 0.35758 m quadratic | 14.4% lower RMSE on one patch |
+| Synthetic optical fusion | 0.04907 inverse-variance vs 0.04060 PSF-aware | 17.3% reduction on 30 simulated test scenes |
+| Verified computational suite | 18/18 tests | Software verification |
+| Physical camera calibration | Pending | Actual Pi captures needed |
+
+[Terrain metrics](results/autzen_spatial_holdout.json) · [Fusion metrics](results/synthetic_fusion_holdout.json) · [Preliminary manuscript](manuscript/DRAFT.md)
+
+## Mathematical foundations
+Diffraction:
+$$\theta_R=1.22\lambda/D,\qquad d_{\rm Airy}=2.44\lambda N.$$
+Passive imaging:
+$$g=h*f+n,\qquad \operatorname{MTF}(f)=|\operatorname{OTF}(f)|.$$
+LiDAR time of flight (group refractive index \(n_g\)):
+$$R=\frac{c\Delta t}{2n_g},\qquad \sigma_R\approx\frac{c\sigma_t}{2n_g}.$$
+Surface-reflectance vegetation index:
+$$NDVI=\frac{\rho_{NIR}-\rho_R}{\rho_{NIR}+\rho_R}.$$
+For full derivations, assumptions, examples and laboratory design see [mathematical foundations](docs/MATHEMATICAL_FOUNDATIONS.md) and the [A–Z manual](docs/MANUAL.md).
+
+## Measurement architecture
+![Workflow](docs/figures/workflow.svg)
+
+| Module | Measurement or analysis |
+|---|---|
+| simulate.py | Optical PSF, MTF, shot noise and timing simulations |
+| capture_pi.py | Supported Raspberry Pi image acquisition and metadata |
+| calibrate.py | Camera intrinsics, distortion and held-out reprojection |
+| photon_transfer.py | Linear paired-flat/dark gain and temporal noise |
+| raster.py | Aligned, masked red/NIR surface-reflectance NDVI |
+| pointcloud.py | Point-cloud plane geometry |
+| copc_pilot.py | Bounded remote public point-cloud access |
+| terrain_validation.py | Buffered spatial holdout in verified metric units |
+| fusion_benchmark.py | PSF-aware reconstruction against averaging baselines |
+
+## Installation
+Python 3.10+. Clone and activate a virtual environment before installing dependencies.
+
+    git clone https://github.com/Biswajit1999/PhotonSense-Lab.git
+    cd PhotonSense-Lab
+    python -m venv .venv
+    python -m pip install -r requirements.txt
     python -m unittest discover -s tests -v
     python simulate.py --out runs/sim
-    python calibrate.py images/train images/holdout --cols 9 --rows 6 --square-mm 25 --out runs/calibration.json
-    python raster.py red.tif nir.tif --scale-red 0.0001 --scale-nir 0.0001 --offset-red 0 --offset-nir 0 --mask clear.tif --out runs/ndvi.tif
-    python pointcloud.py tile.laz --out runs/plane.json
-NDVI example scales are illustrative, not universally valid. Use actual product metadata; mask must be co-registered, nonzero for valid clear pixels. LAS/LAZ input must be a small, preselected planar patch in projected metric coordinates.
-On a Raspberry Pi with supported camera and Raspberry Pi OS camera software:
+    python copc_pilot.py --out runs/autzen
+    python terrain_validation.py --out runs/terrain
+    python fusion_benchmark.py --out runs/fusion
+
+On Windows activate with .venv\Scripts\Activate.ps1; on Linux/macOS use source .venv/bin/activate before pip. Public-data experiments require network access.
+
+## Raspberry Pi laboratory
+Identify your actual sensor and lens. On a compatible Pi OS:
     rpicam-hello --list-cameras
     python capture_pi.py --out captures/session01 --count 15 --exposure-us 10000 --gain 1 --raw
-Capture script uses rpicam-still; legacy OS may use libcamera-still instead (not supported by this script). Verify camera model, focus and settings; raw output is not automatically decoded. Do not aim camera at Sun or lasers. No LiDAR hardware required.
-See docs/MANUAL.md for A–Z curriculum. See docs/EXPERIMENTS.md for practical gates. Code is a first release draft, not executed in the authoring environment.
 
-## Scientific documentation
+Older camera stacks may use different commands. Confirm gain, focus, mode and exposure metadata. Use diffuse illumination; do not point the camera at the Sun or lasers. Print a checkerboard with 9×6 inner corners and measure the actual square pitch. Example with a 25 mm board:
+    python calibrate.py images/train images/holdout --cols 9 --rows 6 --square-mm 25 --out runs/calibration.json
 
-![Architecture](docs/figures/workflow.svg)
+For detector gain, decode raw arrays with documented software and use paired flat/dark exposures:
+    python photon_transfer.py manifest.csv --saturation-dn 4095 --out runs/ptc
 
-- [A–Z laboratory manual](docs/MANUAL.md)
-- [Experimental protocols](docs/EXPERIMENTS.md)
-- [Measurement architecture](docs/ARCHITECTURE.md)
-- [Photon-transfer laboratory](docs/SENSOR_CHARACTERIZATION.md)
-- [Satellite data laboratory](docs/SATELLITE_DATA_LAB.md)
-- [Research integrity and reproducibility](docs/REPRODUCIBILITY.md)
+4095 is illustrative; use the sensor/decoder's real saturation level. JPEGs are not linear sensor data. Physical measurements have not yet been performed.
 
-The paired-frame gain estimator accepts externally decoded linear arrays. It is not a DNG decoder and is not a claim of EMVA compliance. See the laboratory guide for assumptions and validation.
+## Public satellite data
+Example for Landsat 8/9 Collection 2 Level-2 surface reflectance, after verifying metadata and producing a co-registered 1=clear mask:
+    python raster.py SR_B4.tif SR_B5.tif --scale-red 0.0000275 --scale-nir 0.0000275 --offset-red -0.2 --offset-nir -0.2 --mask clear.tif --out runs/ndvi.tif
 
-## Public-data pilot
+Do not apply these coefficients to other products. Inspect CRS, transform, nodata, saturation and QA flags.
 
-[Autzen public LiDAR pilot](docs/PUBLIC_LIDAR_PILOT.md). Real point-cloud descriptive statistics, not absolute accuracy.
+## Learning and research documentation
+| Document | Scope |
+|---|---|
+| [A–Z manual](docs/MANUAL.md) | 26 modules from radiative transfer to research capstone |
+| [Mathematical foundations](docs/MATHEMATICAL_FOUNDATIONS.md) | Derivations, worked examples and uncertainty |
+| [Experimental protocols](docs/EXPERIMENTS.md) | Practical acceptance gates |
+| [Sensor characterization](docs/SENSOR_CHARACTERIZATION.md) | Photon transfer, raw calibration |
+| [Satellite laboratory](docs/SATELLITE_DATA_LAB.md) | NDVI and masks |
+| [LiDAR pilot](docs/PUBLIC_LIDAR_PILOT.md) | COPC, classification, provenance |
+| [Terrain validation](docs/TERRAIN_VALIDATION.md) | Buffered spatial model comparisons |
+| [Fusion capstone](docs/FUSION_CAPSTONE.md) | Controlled inverse-problem benchmark |
+| [Reproducibility](docs/REPRODUCIBILITY.md) | Measurement integrity |
+| [Manuscript](manuscript/DRAFT.md) | Verified preliminary numerical results |
 
-## Independent measurement checks
-
-[Spatially held-out terrain validation](docs/TERRAIN_VALIDATION.md): metric-unit conversion and equal-test-set model comparisons.
-
-## Research manuscript and benchmark
-
-[Optical fusion capstone](docs/FUSION_CAPSTONE.md) and [preliminary manuscript draft](manuscript/DRAFT.md). Verified evidence only; not a submitted paper.
+The laboratory is designed for reproducibility, not claims of novel algorithms without literature and independent validation. No absolute LiDAR accuracy or physical camera performance has been established. Sources include USGS 3DEP/Landsat, Copernicus, laspy and Raspberry Pi documentation.

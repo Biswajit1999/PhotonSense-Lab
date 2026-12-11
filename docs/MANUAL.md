@@ -100,3 +100,6 @@ USGS 3DEP: https://www.usgs.gov/3d-elevation-program
 NASA Earthdata: https://www.earthdata.nasa.gov/
 USGS spectral library: https://www.usgs.gov/labs/spectroscopy-lab
 Suggested books: Goodman, Introduction to Fourier Optics; Hecht, Optics; Jensen, Remote Sensing of the Environment; JCGM 100, Guide to the Expression of Uncertainty in Measurement. Check edition and applicable product documentation.
+
+## Advanced quantitative companion
+Read [Mathematical foundations](MATHEMATICAL_FOUNDATIONS.md) for 11 expanded sections of mathematical derivation, worked examples, experimental assumptions, uncertainty propagation and practical progression. The A–Z modules introduce the terms; the companion develops the physics and quantitative methods in more depth.
