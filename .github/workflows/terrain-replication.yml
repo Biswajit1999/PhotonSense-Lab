@@ -1,0 +1,29 @@
+name: Disjoint terrain replication
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/terrain-replication.yml'
+permissions:
+  contents: read
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python terrain_replication.py --out runs/terrain_replication
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: terrain-replication
+          path: runs/terrain_replication
+          retention-days: 14
+          if-no-files-found: warn
