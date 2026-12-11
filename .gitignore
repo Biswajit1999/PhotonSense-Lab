@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+captures/
+images/
+*.tif
+*.las
+*.laz
