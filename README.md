@@ -98,3 +98,6 @@ The laboratory is designed for reproducibility, not claims of novel algorithms w
 
 ### Extended practical laboratory
 [26-module A–Z practical workbook](docs/PRACTICAL_WORKBOOK.md) · [Disjoint terrain replication protocol](docs/TERRAIN_REPLICATION.md). The replication uses the same public Autzen acquisition; external surveyed validation remains pending.
+
+### Four-patch replication result
+[Executed experiment](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48737380400) · [Results](results/autzen_disjoint_replication.json) · [21/21 tests passed](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48737380458). Across four disjoint patches, 18,029 ground points were evaluated. Equal-patch mean RMSE: OLS 0.43006 m, Huber 0.41477 m, quadratic 0.42940 m. Quadratic wins only 1/4 patches against OLS. The same-acquisition replication does not establish absolute accuracy or external validity.

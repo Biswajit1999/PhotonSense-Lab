@@ -1,0 +1,59 @@
+{
+  "evidence": "REAL_LIDAR_DISJOINT_PATCH_REPLICATION",
+  "run_id": 48737380400,
+  "patches": [
+    {
+      "patch": "west",
+      "n_ground": 5059,
+      "coverage": 1,
+      "rmse_m": {
+        "plane": 0.5030242719251008,
+        "robust_plane": 0.4918129465471279,
+        "quadratic": 0.2747699881544445
+      },
+      "points_sha256": "bc3fc5d1a2b7ccd3cb44d34f5a672d9b07d9c236a405723ab06b89b023396e61"
+    },
+    {
+      "patch": "east",
+      "n_ground": 6666,
+      "coverage": 1,
+      "rmse_m": {
+        "plane": 0.07075954946395673,
+        "robust_plane": 0.0722400946029329,
+        "quadratic": 0.1067946952943412
+      },
+      "points_sha256": "b28f53a8f65c7a250f0188cbb38a9c05a575236163ae2e148b3a37cb3f909138"
+    },
+    {
+      "patch": "south",
+      "n_ground": 2219,
+      "coverage": 1,
+      "rmse_m": {
+        "plane": 0.2845655660824135,
+        "robust_plane": 0.2798124397369518,
+        "quadratic": 0.3546073415634643
+      },
+      "points_sha256": "181b3d4c601c03de4f843ea5ea1a5f3ff8fcf4ba3486295b9421c76be2ec8da8"
+    },
+    {
+      "patch": "north",
+      "n_ground": 4085,
+      "coverage": 1,
+      "rmse_m": {
+        "plane": 0.8619044552686973,
+        "robust_plane": 0.8152331014261315,
+        "quadratic": 0.9814296603496899
+      },
+      "points_sha256": "0d87d7cdccbb2932cbc0f9af7798a3e5ba7de7f0aa99d78d5d9b258996048148"
+    }
+  ],
+  "total_ground_points": 18029,
+  "mean_patch_rmse_m": {
+    "plane": 0.4300634606850421,
+    "robust_plane": 0.414774645578286,
+    "quadratic": 0.42940042134048495
+  },
+  "quadratic_better_patches": 1,
+  "mean_paired_quadratic_minus_plane_m": -0.0006630393445571092,
+  "warning": "Same source acquisition; external survey control unavailable."
+}
