@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "evidence": "REAL_LIDAR_CLASS2",
+  "datasets": [
+    {
+      "key": "autzen2023",
+      "path": "autzen2023.json.gz",
+      "sha256": "dc119dd8b24794c4459544572b0002dbeb98e485a39b82b55ff6f552d09480c7",
+      "artifact_id": 16532317186,
+      "run_id": 48804529921,
+      "patches": 3,
+      "points": 15375
+    }
+  ],
+  "note": "All ground-classified points from the three qualifying Autzen 2023 patches; float32 browser copies in local metres with absolute NAVD88 heights."
+}
