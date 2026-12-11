@@ -26,3 +26,7 @@ See docs/MANUAL.md for A–Z curriculum. See docs/EXPERIMENTS.md for practical g
 - [Research integrity and reproducibility](docs/REPRODUCIBILITY.md)
 
 The paired-frame gain estimator accepts externally decoded linear arrays. It is not a DNG decoder and is not a claim of EMVA compliance. See the laboratory guide for assumptions and validation.
+
+## Public-data pilot
+
+[Autzen public LiDAR pilot](docs/PUBLIC_LIDAR_PILOT.md). Real point-cloud descriptive statistics, not absolute accuracy.
