@@ -103,3 +103,6 @@ Suggested books: Goodman, Introduction to Fourier Optics; Hecht, Optics; Jensen,
 
 ## Advanced quantitative companion
 Read [Mathematical foundations](MATHEMATICAL_FOUNDATIONS.md) for 11 expanded sections of mathematical derivation, worked examples, experimental assumptions, uncertainty propagation and practical progression. The A–Z modules introduce the terms; the companion develops the physics and quantitative methods in more depth.
+
+## Practical workbook
+The [A–Z practical laboratory workbook](PRACTICAL_WORKBOOK.md) provides 26 step-by-step exercises, equations, controls, quantitative deliverables and reporting requirements. Work through the exercises with simulated inputs first, then public data, then actual calibrated hardware.

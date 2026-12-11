@@ -95,3 +95,6 @@ Do not apply these coefficients to other products. Inspect CRS, transform, nodat
 | [Manuscript](manuscript/DRAFT.md) | Verified preliminary numerical results |
 
 The laboratory is designed for reproducibility, not claims of novel algorithms without literature and independent validation. No absolute LiDAR accuracy or physical camera performance has been established. Sources include USGS 3DEP/Landsat, Copernicus, laspy and Raspberry Pi documentation.
+
+### Extended practical laboratory
+[26-module A–Z practical workbook](docs/PRACTICAL_WORKBOOK.md) · [Disjoint terrain replication protocol](docs/TERRAIN_REPLICATION.md). The replication uses the same public Autzen acquisition; external surveyed validation remains pending.
