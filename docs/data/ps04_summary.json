@@ -1,0 +1,65 @@
+{
+  "evidence": "EXPLORATORY_REAL_SPATIAL_GAP_SENSITIVITY",
+  "equal_patch_summary": [
+    {
+      "buffer_m": 0,
+      "mean_patch_rmse_m": {
+        "plane": 0.4605598889012336,
+        "quadratic": 0.365556606275695,
+        "idw64": 0.27822682336096427,
+        "local_plane128": 0.19292936992114162,
+        "tin_fallback": 0.2078995955533116
+      },
+      "mean_patch_median_nearest_m": 2.4920425481216433,
+      "mean_patch_tin_fallback_fraction": 0.26873611023697325
+    },
+    {
+      "buffer_m": 1,
+      "mean_patch_rmse_m": {
+        "plane": 0.47893289559285024,
+        "quadratic": 0.39240208298841367,
+        "idw64": 0.31686520502667714,
+        "local_plane128": 0.2346222096503563,
+        "tin_fallback": 0.22216632867569666
+      },
+      "mean_patch_median_nearest_m": 3.4983451112614277,
+      "mean_patch_tin_fallback_fraction": 0.3067602399869438
+    },
+    {
+      "buffer_m": 2,
+      "mean_patch_rmse_m": {
+        "plane": 0.49784438061533914,
+        "quadratic": 0.422503210277994,
+        "idw64": 0.3499508762024716,
+        "local_plane128": 0.2936339438571415,
+        "tin_fallback": 0.3034608515180989
+      },
+      "mean_patch_median_nearest_m": 4.509235480840477,
+      "mean_patch_tin_fallback_fraction": 0.33857387956705925
+    },
+    {
+      "buffer_m": 4,
+      "mean_patch_rmse_m": {
+        "plane": 0.5427597030505767,
+        "quadratic": 0.48676481617486594,
+        "idw64": 0.4138932839647498,
+        "local_plane128": 0.41445818151536185,
+        "tin_fallback": 0.43440709220339824
+      },
+      "mean_patch_median_nearest_m": 6.491111335110315,
+      "mean_patch_tin_fallback_fraction": 0.3962487645734613
+    }
+  ],
+  "patch_counts": [
+    5205,
+    5997,
+    4173
+  ],
+  "execution": {
+    "run_id": 48851993045,
+    "job_id": 150219603746,
+    "source_commit": "ec3df0fde3384182dbcd643fd10ee62d2700bca6",
+    "workflow": "https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48851993045",
+    "result_scope": "Exact aggregate output from successful job; detailed patch and fold records in workflow artifact"
+  }
+}

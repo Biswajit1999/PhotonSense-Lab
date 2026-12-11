@@ -119,3 +119,9 @@ stronger fixed local-plane baseline overturns the original adaptive advantage. S
 ## Frozen external validation
 
 [PS-03 independent-acquisition protocol](docs/RESEARCH_PS03.md). External data access and verification are tested by the external-transfer workflow. Results are not assumed.
+
+## PS04 observational diagnostic
+
+Equal-patch RMSE winners at 0, 1, 2, 4 m: local plane-128 (0.192929 m), TIN + fallback (0.222166 m), local plane-128 (0.293634 m), IDW-64 (0.413893 m). The 4 m difference from local plane-128 is just 0.000565 m, not evidence of meaningful superiority. All 15,375 measured returns are included; one acquisition only. Mean TIN fallback fraction increases from 26.87% to 39.62%.
+
+[Protocol](docs/RESEARCH_PS04.md) · [Executed result](results/ps04_summary.json) · [Workflow](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48851993045)
