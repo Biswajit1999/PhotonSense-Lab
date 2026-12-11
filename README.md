@@ -101,3 +101,9 @@ The laboratory is designed for reproducibility, not claims of novel algorithms w
 
 ### Four-patch replication result
 [Executed experiment](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48737380400) · [Results](results/autzen_disjoint_replication.json) · [21/21 tests passed](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48737380458). Across four disjoint patches, 18,029 ground points were evaluated. Equal-patch mean RMSE: OLS 0.43006 m, Huber 0.41477 m, quadratic 0.42940 m. Quadratic wins only 1/4 patches against OLS. The same-acquisition replication does not establish absolute accuracy or external validity.
+
+## New exploratory research benchmark (2026-12-11)
+
+[PS-01 research question](docs/RESEARCH_QUESTION_PS01.md): nested buffered model selection with IDW baseline. Five previously examined real Autzen patches, 23,089 ground points, mean patch RMSE 0.37312 m vs best fixed comparator 0.41504 m. This is exploratory same-acquisition evidence.
+
+No originality or external-validation claim; independent confirmatory experiments are required.

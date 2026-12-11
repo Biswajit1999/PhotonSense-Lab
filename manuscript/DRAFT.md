@@ -48,3 +48,9 @@ The benchmark completed successfully ([48734228246](https://github.com/Biswajit1
 
 ## Disjoint spatial replication: model ranking changes across terrain
 All four predeclared additional Autzen patches succeeded (run 48737380400; 21/21 tests). Their 18,029 ground points were evaluated using the same buffered spatial holdouts. Equal-patch mean RMSE was 0.430063 m for OLS plane, 0.414775 m for Huber plane, and 0.429400 m for quadratic. The quadratic improved on OLS in only one of four patches; its earlier 14.4% improvement is not generalizable even within this acquisition. The robust plane reduced mean patch RMSE by about 3.55% relative to OLS. Four spatial patches from one acquisition cannot support external generalization or absolute accuracy. All patch-level results, including negative comparisons, are preserved in results/autzen_disjoint_replication.json and .csv.
+
+## New exploratory research benchmark (2026-12-11)
+
+[PS-01 research question](../docs/RESEARCH_QUESTION_PS01.md): nested buffered model selection with IDW baseline. Five previously examined real Autzen patches, 23,089 ground points, mean patch RMSE 0.37312 m vs best fixed comparator 0.41504 m. This is exploratory same-acquisition evidence.
+
+No originality or external-validation claim; independent confirmatory experiments are required.
