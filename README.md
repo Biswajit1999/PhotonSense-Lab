@@ -13,3 +13,16 @@ On a Raspberry Pi with supported camera and Raspberry Pi OS camera software:
     python capture_pi.py --out captures/session01 --count 15 --exposure-us 10000 --gain 1 --raw
 Capture script uses rpicam-still; legacy OS may use libcamera-still instead (not supported by this script). Verify camera model, focus and settings; raw output is not automatically decoded. Do not aim camera at Sun or lasers. No LiDAR hardware required.
 See docs/MANUAL.md for A–Z curriculum. See docs/EXPERIMENTS.md for practical gates. Code is a first release draft, not executed in the authoring environment.
+
+## Scientific documentation
+
+![Architecture](docs/figures/workflow.svg)
+
+- [A–Z laboratory manual](docs/MANUAL.md)
+- [Experimental protocols](docs/EXPERIMENTS.md)
+- [Measurement architecture](docs/ARCHITECTURE.md)
+- [Photon-transfer laboratory](docs/SENSOR_CHARACTERIZATION.md)
+- [Satellite data laboratory](docs/SATELLITE_DATA_LAB.md)
+- [Research integrity and reproducibility](docs/REPRODUCIBILITY.md)
+
+The paired-frame gain estimator accepts externally decoded linear arrays. It is not a DNG decoder and is not a claim of EMVA compliance. See the laboratory guide for assumptions and validation.
