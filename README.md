@@ -115,3 +115,7 @@ No originality or external-validation claim; independent confirmatory experiment
 ## PS-02 — stronger exploratory comparison
 
 stronger fixed local-plane baseline overturns the original adaptive advantage. See [PS-02 protocol](docs/RESEARCH_PS02.md). Same previously examined data; independent confirmation and originality assessment remain pending.
+
+## Frozen external validation
+
+[PS-03 independent-acquisition protocol](docs/RESEARCH_PS03.md). External data access and verification are tested by the external-transfer workflow. Results are not assumed.
