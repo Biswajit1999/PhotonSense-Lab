@@ -1,0 +1,185 @@
+{
+  "run_id": 48804529921,
+  "commit": "1c6c7c171a570ae5bbc3c03694006150b0ab9cf7",
+  "source": "GitHub Actions decoded job logs",
+  "records": [
+    {
+      "kind": "PS03_SOURCE",
+      "data": {
+        "acquisition": "chicago",
+        "source": "https://data.pointcloud.org/chicago-downtown/chicago-downtown.copc.laz",
+        "status": "FAILED_SOURCE",
+        "error": "explicit projected horizontal and vertical CRS required"
+      }
+    },
+    {
+      "kind": "PS03_SOURCE",
+      "data": {
+        "acquisition": "copenhagen",
+        "source": "https://data.pointcloud.org/denmark/copenhagen-kastellet.copc.laz",
+        "status": "FAILED_SOURCE",
+        "error": "explicit projected horizontal and vertical CRS required"
+      }
+    },
+    {
+      "kind": "PS03_PATCH",
+      "data": {
+        "acquisition": "autzen2023",
+        "patch": 0,
+        "fraction": [
+          0.4,
+          0.4
+        ],
+        "source": "https://data.pointcloud.org/autzen-2023/autzen-2023/autzen-2023.copc.laz",
+        "status": "SUCCESS",
+        "bounds_native": [
+          [
+            194202.70579553832,
+            259491.80579802013
+          ],
+          [
+            194233.1857955383,
+            259522.2857980201
+          ]
+        ],
+        "n_ground": 5205,
+        "sha256": "dd753f1c0cecf50fdc3890240888a41280e87bd588863070789db470cb33af57",
+        "n_test": 5205,
+        "coverage": 1,
+        "rmse": {
+          "plane": 0.2888943621930372,
+          "robust_plane": 0.2617999602249884,
+          "quadratic": 0.3339363490984763,
+          "idw16": 0.21668209653756715,
+          "idw64": 0.23123301156984624,
+          "local_plane32": 0.16601476929892,
+          "local_plane128": 0.13263041323783425,
+          "tin_fallback": 0.14526297785900852,
+          "nested_original": 0.21841706752010498,
+          "nested_extended": 0.23167516740185615
+        }
+      }
+    },
+    {
+      "kind": "PS03_PATCH",
+      "data": {
+        "acquisition": "autzen2023",
+        "patch": 1,
+        "fraction": [
+          0.5,
+          0.5
+        ],
+        "source": "https://data.pointcloud.org/autzen-2023/autzen-2023/autzen-2023.copc.laz",
+        "status": "SUCCESS",
+        "bounds_native": [
+          [
+            194294.14588702645,
+            259674.68566871574
+          ],
+          [
+            194324.62588702643,
+            259705.16566871572
+          ]
+        ],
+        "n_ground": 5997,
+        "sha256": "af69ad6d8e07ef2af3a7043efb0640a14f0799511c564a4dcd99d6a2919c7d67",
+        "n_test": 5997,
+        "coverage": 1,
+        "rmse": {
+          "plane": 1.0150847858801453,
+          "robust_plane": 1.0398025824372468,
+          "quadratic": 0.7376606504084187,
+          "idw16": 0.5740719567778293,
+          "idw64": 0.6085217502955613,
+          "local_plane32": 0.43267449362939653,
+          "local_plane128": 0.47691596217304316,
+          "tin_fallback": 0.4131136606877604,
+          "nested_original": 0.7695761914600131,
+          "nested_extended": 0.6443087038589558
+        }
+      }
+    },
+    {
+      "kind": "PS03_PATCH",
+      "data": {
+        "acquisition": "autzen2023",
+        "patch": 2,
+        "fraction": [
+          0.6,
+          0.6
+        ],
+        "source": "https://data.pointcloud.org/autzen-2023/autzen-2023/autzen-2023.copc.laz",
+        "status": "SUCCESS",
+        "bounds_native": [
+          [
+            194385.5859785146,
+            259857.5655394114
+          ],
+          [
+            194416.06597851458,
+            259888.04553941137
+          ]
+        ],
+        "n_ground": 4173,
+        "sha256": "2138aafbff17965cb97f1be6d5812a9d0d4f6c08ef40ae455bd88da96dd8f46c",
+        "n_test": 4173,
+        "coverage": 1,
+        "rmse": {
+          "plane": 0.1324495772989861,
+          "robust_plane": 0.14239416408800856,
+          "quadratic": 0.10503900699324734,
+          "idw16": 0.10580407527881114,
+          "idw64": 0.10967746568857602,
+          "local_plane32": 0.11955258692398009,
+          "local_plane128": 0.09532181388860321,
+          "tin_fallback": 0.11283568916184078,
+          "nested_original": 0.11357369646199568,
+          "nested_extended": 0.11316899271305997
+        }
+      }
+    },
+    {
+      "kind": "PS03_RESULT",
+      "data": {
+        "acquisitions": {
+          "autzen2023": {
+            "n_patches": 3,
+            "n_test": 15375,
+            "mean_patch_rmse_m": {
+              "plane": 0.47880957512405625,
+              "robust_plane": 0.4813322355834146,
+              "quadratic": 0.39221200216671415,
+              "idw16": 0.2988527095314026,
+              "idw64": 0.3164774091846612,
+              "local_plane32": 0.2394139499507655,
+              "local_plane128": 0.23495606309982686,
+              "tin_fallback": 0.22373744256953657,
+              "nested_original": 0.3671889851473713,
+              "nested_extended": 0.32971762132462396
+            }
+          }
+        },
+        "n_acquisitions": 1,
+        "equal_acquisition_mean_rmse_m": {
+          "plane": 0.47880957512405625,
+          "robust_plane": 0.4813322355834146,
+          "quadratic": 0.39221200216671415,
+          "idw16": 0.2988527095314026,
+          "idw64": 0.3164774091846612,
+          "local_plane32": 0.2394139499507655,
+          "local_plane128": 0.23495606309982686,
+          "tin_fallback": 0.22373744256953657,
+          "nested_original": 0.3671889851473713,
+          "nested_extended": 0.32971762132462396
+        },
+        "paired_nested_minus_fixed_local128_m": [
+          0.0947615582247971
+        ],
+        "paired_difference_range_m": [
+          0.0947615582247971,
+          0.0947615582247971
+        ]
+      }
+    }
+  ]
+}
