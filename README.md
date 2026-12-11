@@ -30,3 +30,7 @@ The paired-frame gain estimator accepts externally decoded linear arrays. It is 
 ## Public-data pilot
 
 [Autzen public LiDAR pilot](docs/PUBLIC_LIDAR_PILOT.md). Real point-cloud descriptive statistics, not absolute accuracy.
+
+## Independent measurement checks
+
+[Spatially held-out terrain validation](docs/TERRAIN_VALIDATION.md): metric-unit conversion and equal-test-set model comparisons.
