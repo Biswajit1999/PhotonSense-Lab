@@ -1,0 +1,29 @@
+name: Preserve PS06 original report
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/ps06-archive.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Retrieve original artifact without rerunning experiment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api /repos/${{ github.repository }}/actions/artifacts/16621176918/zip > original.zip
+      - name: Verify and expose exact report for archival
+        run: |
+          python - <<'PY'
+          import base64,hashlib,zipfile
+          with zipfile.ZipFile('original.zip') as z:
+              data=z.read('report.json')
+          assert hashlib.sha256(data).hexdigest()=='9fee1761a698deed56847f1cec3fb3bcf7a51f540a586589815c9953e7f3a245'
+          payload=base64.b64encode(data).decode('ascii')
+          for i in range(0,len(payload),4096): print('REPORT_CHUNK '+str(i//4096)+' '+payload[i:i+4096])
+          print('REPORT_DONE '+str(len(payload)))
+          PY

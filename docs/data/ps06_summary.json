@@ -1,0 +1,209 @@
+{
+  "evidence": "EXTERNAL_LAKE_TAHOE_2010_TRANSFER",
+  "source_doi": "https://doi.org/10.5069/G9PN93H2",
+  "endpoint": "https://opentopography.s3.sdsc.edu",
+  "catalog_n": 1937,
+  "selected_tiles": [
+    {
+      "Key": "TAHOE/ot_38119H8319S.laz",
+      "Size": 76825633,
+      "ETag": "\"00000000000000000000000000000000-1\""
+    },
+    {
+      "Key": "TAHOE/ot_38120H2413.laz",
+      "Size": 93163872,
+      "ETag": "\"00000000000000000000000000000000-1\""
+    },
+    {
+      "Key": "TAHOE/ot_39120A2222S.laz",
+      "Size": 72242887,
+      "ETag": "\"00000000000000000000000000000000-1\""
+    }
+  ],
+  "summary": [
+    {
+      "buffer_m": 0,
+      "equal_patch_rmse_m": {
+        "plane": 0.6112979319079256,
+        "quadratic": 0.5613947227543764,
+        "idw64": 1.6215338293567132,
+        "local_plane128": 0.2773642083946232,
+        "tin_fallback": 0.29619586387182517,
+        "equal_mean": 0.4667704275967079,
+        "median_ensemble": 0.362008451695516,
+        "local_pair_mean": 0.8274854716055957,
+        "local_triple_mean": 0.581349062845193
+      },
+      "n_test": 7290,
+      "paired_equal_minus_local128_m": [
+        0.1737397258632986,
+        0.10339134814970269,
+        0.2910875835932527
+      ]
+    },
+    {
+      "buffer_m": 1,
+      "equal_patch_rmse_m": {
+        "plane": 0.6363436199812734,
+        "quadratic": 0.5981806894251829,
+        "idw64": 1.9248549081004664,
+        "local_plane128": 0.33127192258338095,
+        "tin_fallback": 0.3745694534282342,
+        "equal_mean": 0.5287534713233696,
+        "median_ensemble": 0.4091274501019087,
+        "local_pair_mean": 0.977099111172096,
+        "local_triple_mean": 0.6724458790677045
+      },
+      "n_test": 7290,
+      "paired_equal_minus_local128_m": [
+        0.20360825992814116,
+        0.12242390897160571,
+        0.2664124773202189
+      ]
+    },
+    {
+      "buffer_m": 2,
+      "equal_patch_rmse_m": {
+        "plane": 0.6699901293649598,
+        "quadratic": 0.6480997368467599,
+        "idw64": 2.2323585120756126,
+        "local_plane128": 0.3921983462900505,
+        "tin_fallback": 0.4335359675302648,
+        "equal_mean": 0.588919516631543,
+        "median_ensemble": 0.4389007982329945,
+        "local_pair_mean": 1.1412294920218693,
+        "local_triple_mean": 0.7696434924186045
+      },
+      "n_test": 7290,
+      "paired_equal_minus_local128_m": [
+        0.21822853514129475,
+        0.1282353528157113,
+        0.24369962306747106
+      ]
+    },
+    {
+      "buffer_m": 4,
+      "equal_patch_rmse_m": {
+        "plane": 0.7355618366866431,
+        "quadratic": 0.7513744968363593,
+        "idw64": 2.937055433235725,
+        "local_plane128": 0.5809380011038767,
+        "tin_fallback": 0.5718993742687232,
+        "equal_mean": 0.7713426635223813,
+        "median_ensemble": 0.5697466638014731,
+        "local_pair_mean": 1.5466265454550472,
+        "local_triple_mean": 1.0589395987053656
+      },
+      "n_test": 7290,
+      "paired_equal_minus_local128_m": [
+        0.18205156820157126,
+        0.16789945038430137,
+        0.22126296866964112
+      ]
+    }
+  ],
+  "n_success": 3,
+  "warning": "Three deterministic tiles at most, one acquisition. No acquisition-level confidence interval. Published metadata supplies vertical CRS if absent from LAS. Comparison uses held-out measured returns, not surveyed absolute accuracy. No substitution of failed tiles. Full density differs from earlier COPC sample.",
+  "records_from_log": [
+    {
+      "patch": 0,
+      "tile": {
+        "Key": "TAHOE/ot_38119H8319S.laz",
+        "Size": 76825633,
+        "ETag": "\"00000000000000000000000000000000-1\""
+      },
+      "status": "SUCCESS",
+      "tile_sha256": "774e13ff0320e2a2edbee9b9baf0b7df9aee48e584d35f9e8d0564edc0e3aef6",
+      "classification_counts": {
+        "1": 12473,
+        "2": 2546
+      },
+      "n_ground": 2546,
+      "bounds_m": [
+        [
+          763980.345,
+          4309028.85
+        ],
+        [
+          764010.825,
+          4309059.33
+        ]
+      ],
+      "unit_basis": "embedded horizontal plus published vertical metadata (embedded vertical checked if compound)",
+      "patch_sha256": "b6331194287b107ddb8fb5e54f30d749bd9a769a833f60414762d023056cae37",
+      "residual_sha256": "73ba2afa34769cf7b5b6b352edadb64c7247cc51fcd6c497b302100768d5114f"
+    },
+    {
+      "patch": 1,
+      "tile": {
+        "Key": "TAHOE/ot_38120H2413.laz",
+        "Size": 93163872,
+        "ETag": "\"00000000000000000000000000000000-1\""
+      },
+      "status": "SUCCESS",
+      "tile_sha256": "56f368e555f995ce18826b983e1cd47028e22571321a5983d6e323862945290f",
+      "classification_counts": {
+        "1": 9073,
+        "2": 3547
+      },
+      "n_ground": 3547,
+      "bounds_m": [
+        [
+          746576.29,
+          4310211.48
+        ],
+        [
+          746606.77,
+          4310241.960000001
+        ]
+      ],
+      "unit_basis": "embedded horizontal plus published vertical metadata (embedded vertical checked if compound)",
+      "patch_sha256": "3c18edc47d4d41cb0cc1a5fbb92cd27d47e2c272b40bf9e6065912bcb79a4fb1",
+      "residual_sha256": "fb7f6a8edf675305696366222de3799e5a9c2fb6154dd9b311a3a72b3f693ff4"
+    },
+    {
+      "patch": 2,
+      "tile": {
+        "Key": "TAHOE/ot_39120A2222S.laz",
+        "Size": 72242887,
+        "ETag": "\"00000000000000000000000000000000-1\""
+      },
+      "status": "SUCCESS",
+      "tile_sha256": "efdc81bbeeeadd2ac9e7d38adf8176818708e25d77897b8162c05065e3db9576",
+      "classification_counts": {
+        "1": 17204,
+        "2": 1197
+      },
+      "n_ground": 1197,
+      "bounds_m": [
+        [
+          744941.765,
+          4327859.805
+        ],
+        [
+          744972.245,
+          4327890.285
+        ]
+      ],
+      "unit_basis": "embedded horizontal plus published vertical metadata (embedded vertical checked if compound)",
+      "patch_sha256": "bb71a32886d52275d6376d881d2eb805fcb996d5dd336ebb66ea07ce69a68ed8",
+      "residual_sha256": "36693d5005a8ed57a5cf0d146d177d9eabef8c231d14733f922e8be6404fc271"
+    }
+  ],
+  "execution": {
+    "run_id": 48985008296,
+    "job_id": 150666334938,
+    "source_commit": "e1def9629d4120814c107730f9c53af4be1a338e",
+    "artifact_id": 16621176918,
+    "artifact_url": "https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48985008296/artifacts/16621176918",
+    "report_sha256": "9fee1761a698deed56847f1cec3fb3bcf7a51f540a586589815c9953e7f3a245",
+    "archive_sha256": "181d6bb58cb993924499ecc1c3754459c7797fd533df395fd036bab01339bbe2"
+  },
+  "independent_artifact_verification": {
+    "patch_and_residual_npz_hashes": "PASS",
+    "point_counts": "PASS",
+    "all_patch_buffer_model_rmse_recomputed": "PASS",
+    "embedded_vertical_crs": "ABSENT; published NAVD88 metre metadata used"
+  },
+  "note": "This is the exact aggregate and patch log output with verification metadata, not the full original report."
+}

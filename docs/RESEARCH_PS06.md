@@ -7,3 +7,11 @@ Freeze before accessing elevations: anonymous bulk catalog TAHOE/; choose LAS/LA
 Use PS-04 five fixed models and PS-05 equal-weight ensemble; add median ensemble, average of IDW64 and local plane128, and average of those two plus TIN fallback, all fixed in advance. Same nine spatial blocks, 0/1/2/4 m buffers, no target elevation for prediction. Primary contrast at 4 m: original equal mean vs fixed local plane128 and retrospective best fixed. Report all buffers and alternatives. No method selection or tuning based on Tahoe. One external acquisition is useful but not enough for acquisition-level uncertainty. Difference from Autzen COPC sampling noted; no claims of absolute surveyed accuracy or novelty.
 
 Execution: `python tahoe_replication.py --out runs/tahoe`. Report and PNG plots retained as workflow artifacts, including failures.
+
+## Executed outcome
+
+All three frozen Lake Tahoe tiles passed; 7,290 class-2 returns from 242,232,392 downloaded bytes. At 4 m, equal-weight mean RMSE 0.77134266 m vs local plane128 0.58093800 m (+32.7754%) and TIN fallback 0.57189937 m (+34.8738%). Paired mean-minus-local128 RMSE differences +0.18205157, +0.16789945, +0.22126297 m. Median ensemble 0.56974666 m is 0.00215271 m (0.3764%) below TIN in the equal-patch mean, with mixed paired results; no superiority established. Original ensemble improvement fails replication. One external acquisition, not independent surveying truth. Embedded horizontal EPSG:26910; no embedded vertical CRS in these three tiles, so published NAVD88 metre metadata supplies vertical provenance. No failed tiles or substitutions. All stored point and residual NPZ hashes verified and all patch-buffer-model RMSE values independently recalculated.
+
+[Run](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48985008296) · [Original artifact](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48985008296/artifacts/16621176918) · [Verified aggregate](../results/ps06_summary.json).
+
+Exact original report SHA-256: `9fee1761a698deed56847f1cec3fb3bcf7a51f540a586589815c9953e7f3a245`. Downloaded artifact SHA-256: `181d6bb58cb993924499ecc1c3754459c7797fd533df395fd036bab01339bbe2`. The archival-only workflow retrieves the original report without re-running the science.

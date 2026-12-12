@@ -131,3 +131,9 @@ Equal-patch RMSE winners at 0, 1, 2, 4 m: local plane-128 (0.192929 m), TIN + fa
 The geometry selector beats the retrospective best individual fixed comparator at 1 and 2 m by 1.05% and 2.74%, but loses at 0 and 4 m. The equal-weight ensemble is strongest at 4 m (0.353537 m against 0.413893 m best fixed; 14.58% lower). The 61,500 target-buffer combinations reuse 15,375 unique returns from three patches of one acquisition. No independent acquisition validation. Prioritize frozen ensemble replication, not a universal superiority claim.
 
 [Protocol](docs/RESEARCH_PS05.md) · [Full result](results/ps05_result.json) · [Execution](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48855924305)
+
+## PS-06 Lake Tahoe external replication
+
+All three frozen Lake Tahoe tiles passed; 7,290 class-2 returns from 242,232,392 downloaded bytes. At 4 m, equal-weight mean RMSE 0.77134266 m vs local plane128 0.58093800 m (+32.7754%) and TIN fallback 0.57189937 m (+34.8738%). Paired mean-minus-local128 RMSE differences +0.18205157, +0.16789945, +0.22126297 m. Median ensemble 0.56974666 m is 0.00215271 m (0.3764%) below TIN in the equal-patch mean, with mixed paired results; no superiority established. Original ensemble improvement fails replication. One external acquisition, not independent surveying truth. Embedded horizontal EPSG:26910; no embedded vertical CRS in these three tiles, so published NAVD88 metre metadata supplies vertical provenance. No failed tiles or substitutions. All stored point and residual NPZ hashes verified and all patch-buffer-model RMSE values independently recalculated.
+
+[Verified summary](results/ps06_summary.json) · [Protocol](docs/RESEARCH_PS06.md) · [Original run](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48985008296) · [Original artifact](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48985008296/artifacts/16621176918).
