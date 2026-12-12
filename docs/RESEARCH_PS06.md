@@ -15,3 +15,5 @@ All three frozen Lake Tahoe tiles passed; 7,290 class-2 returns from 242,232,392
 [Run](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48985008296) · [Original artifact](https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48985008296/artifacts/16621176918) · [Verified aggregate](../results/ps06_summary.json).
 
 Exact original report SHA-256: `9fee1761a698deed56847f1cec3fb3bcf7a51f540a586589815c9953e7f3a245`. Downloaded artifact SHA-256: `181d6bb58cb993924499ecc1c3754459c7797fd533df395fd036bab01339bbe2`. The archival-only workflow retrieves the original report without re-running the science.
+
+The [exact original report](../results/ps06_original_report.json) is now permanently archived byte-for-byte. The Git blob SHA-1 `601049a95dbdf17748766f4f9e832d897ce37cc5` matches the independently downloaded report, and SHA-256 is `9fee1761a698deed56847f1cec3fb3bcf7a51f540a586589815c9953e7f3a245`. Archival-only run: https://github.com/Biswajit1999/PhotonSense-Lab/actions/runs/48991970400 . No science rerun.
